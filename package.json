@@ -1,0 +1,10 @@
+{
+  "name": "pipedream-peoplesearch-workflows",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ready-to-deploy Pipedream Node.js and Python workflow steps for PeopleSearch.im B2B people search, reverse email lookup, and live SMTP verification.",
+  "scripts": {
+    "test": "node --test test/components.test.mjs"
+  },
+  "license": "MIT"
+}
